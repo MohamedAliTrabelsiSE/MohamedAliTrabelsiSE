@@ -1,76 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="540" viewBox="0 0 1100 540" role="img">
-  <rect width="1100" height="540" rx="20" fill="#0b0d11"/>
-  <rect x="1.25" y="1.25" width="1097.5" height="537.5" rx="19" fill="none" stroke="#2a3140" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="600" viewBox="0 0 1100 600" role="img" aria-label="How I design software: services, realtime, and delivery">
+  <rect width="1100" height="600" rx="20" fill="#0b0d11"/>
+  <rect x="1.25" y="1.25" width="1097.5" height="597.5" rx="19" fill="none" stroke="#2a3140" stroke-width="1.5"/>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="48" y="44" fill="#6ee7b7" font-size="12" font-weight="600" letter-spacing="2.4">RUNTIME</text>
-    <text x="48" y="68" fill="#9aa3b2" font-size="14">Clients to gateway to services. Models sit on the queue, not in every controller.</text>
+    <text x="44" y="46" fill="#6ee7b7" font-size="12" font-weight="600" letter-spacing="2.4">HOW I DESIGN SOFTWARE</text>
+    <text x="44" y="72" fill="#9aa3b2" font-size="14">Backend services first, then the real-time path. Models and map providers stay behind a checked boundary.</text>
 
-    <rect x="48" y="92" width="230" height="72" rx="12" fill="#161b24" stroke="#2d3544"/>
-    <text x="163" y="122" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">CLIENTS</text>
-    <text x="163" y="146" text-anchor="middle" fill="#f4f7fb" font-size="16" font-weight="600">Web / Mobile</text>
+    <text x="44" y="112" fill="#6ee7b7" font-size="12" font-weight="600" letter-spacing="2.4">SERVICES</text>
+    <text x="44" y="134" fill="#9aa3b2" font-size="13">REST stays layered. PostgreSQL and MongoDB sit behind the service, and queues carry work that should not block the response.</text>
 
-    <rect x="318" y="92" width="230" height="72" rx="12" fill="#161b24" stroke="#2d3544"/>
-    <text x="433" y="122" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">EDGE</text>
-    <text x="433" y="146" text-anchor="middle" fill="#f4f7fb" font-size="16" font-weight="600">Gateway / BFF</text>
+    <rect x="44" y="150" width="222" height="68" rx="12" fill="#161b24" stroke="#2d3544"/>
+    <text x="155" y="176" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">CLIENTS</text>
+    <text x="155" y="198" text-anchor="middle" fill="#f4f7fb" font-size="15" font-weight="600">Web / mobile</text>
 
-    <path d="M278 128H318" stroke="#6ee7b7" stroke-width="2"/>
-    <path d="M310 122L318 128L310 134" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+    <rect x="306" y="150" width="222" height="68" rx="12" fill="#161b24" stroke="#2d3544"/>
+    <text x="417" y="176" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">API</text>
+    <text x="417" y="198" text-anchor="middle" fill="#f4f7fb" font-size="15" font-weight="600">NestJS</text>
 
-    <rect x="588" y="76" width="200" height="48" rx="10" fill="#161b24" stroke="#2d3544"/>
-    <text x="688" y="106" text-anchor="middle" fill="#f4f7fb" font-size="14" font-weight="600">IAM</text>
+    <rect x="568" y="150" width="222" height="68" rx="12" fill="#161b24" stroke="#2d3544"/>
+    <text x="679" y="176" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">CORE</text>
+    <text x="679" y="198" text-anchor="middle" fill="#f4f7fb" font-size="15" font-weight="600">Domain services</text>
 
-    <rect x="588" y="134" width="200" height="48" rx="10" fill="#161b24" stroke="#2d3544"/>
-    <text x="688" y="164" text-anchor="middle" fill="#f4f7fb" font-size="14" font-weight="600">Domain services</text>
+    <rect x="830" y="150" width="222" height="68" rx="12" fill="#12201c" stroke="#2f5a4a"/>
+    <text x="941" y="176" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">DATA</text>
+    <text x="941" y="198" text-anchor="middle" fill="#f4f7fb" font-size="15" font-weight="600">SQL / document</text>
 
-    <rect x="588" y="192" width="200" height="56" rx="10" fill="#12201c" stroke="#2f5a4a"/>
-    <text x="688" y="216" text-anchor="middle" fill="#f4f7fb" font-size="14" font-weight="600">Workers</text>
-    <text x="688" y="236" text-anchor="middle" fill="#9aa3b2" font-size="11">jobs / notify / LLM</text>
+    <path d="M266 184H306" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M298 178L306 184L298 190" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M528 184H568" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M560 178L568 184L560 190" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M790 184H830" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M822 178L830 184L822 190" fill="none" stroke="#6ee7b7" stroke-width="2"/>
 
-    <path d="M548 128H588" stroke="#6ee7b7" stroke-width="2"/>
-    <path d="M580 122L588 128L580 134" fill="none" stroke="#6ee7b7" stroke-width="2"/>
-    <path d="M568 128V220H588" fill="none" stroke="#2d3544" stroke-width="2"/>
+    <text x="44" y="258" fill="#6ee7b7" font-size="12" font-weight="600" letter-spacing="2.4">REALTIME</text>
+    <text x="44" y="280" fill="#9aa3b2" font-size="13">Voice and live tracking stay on the socket. Tools are validated before they run, and a draft stops for the person's decision.</text>
 
-    <rect x="828" y="124" width="224" height="88" rx="12" fill="#161b24" stroke="#2d3544"/>
-    <text x="940" y="160" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">DATA</text>
-    <text x="940" y="186" text-anchor="middle" fill="#f4f7fb" font-size="16" font-weight="600">SQL / Document</text>
+    <rect x="44" y="296" width="222" height="68" rx="12" fill="#161b24" stroke="#2d3544"/>
+    <text x="155" y="322" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">STREAM</text>
+    <text x="155" y="344" text-anchor="middle" fill="#f4f7fb" font-size="15" font-weight="600">WebSocket</text>
 
-    <path d="M788 168H828" stroke="#6ee7b7" stroke-width="2"/>
-    <path d="M820 162L828 168L820 174" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+    <rect x="306" y="296" width="222" height="68" rx="12" fill="#161b24" stroke="#2d3544"/>
+    <text x="417" y="322" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">CHECK</text>
+    <text x="417" y="344" text-anchor="middle" fill="#f4f7fb" font-size="15" font-weight="600">Validated tools</text>
 
-    <text x="48" y="300" fill="#6ee7b7" font-size="12" font-weight="600" letter-spacing="2.4">DELIVERY</text>
-    <text x="48" y="324" fill="#9aa3b2" font-size="14">PR checks, then promote. Recette before prod. Secrets stay out of git.</text>
+    <rect x="568" y="296" width="222" height="68" rx="12" fill="#161b24" stroke="#2d3544"/>
+    <text x="679" y="322" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">HOLD</text>
+    <text x="679" y="344" text-anchor="middle" fill="#f4f7fb" font-size="15" font-weight="600">Uncertain cases</text>
 
-    <rect x="48" y="348" width="168" height="64" rx="12" fill="#161b24" stroke="#2d3544"/>
-    <text x="132" y="376" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">PR</text>
-    <text x="132" y="398" text-anchor="middle" fill="#f4f7fb" font-size="14" font-weight="600">lint / tests</text>
+    <rect x="830" y="296" width="222" height="68" rx="12" fill="#12201c" stroke="#2f5a4a"/>
+    <text x="941" y="322" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">DECIDE</text>
+    <text x="941" y="344" text-anchor="middle" fill="#f4f7fb" font-size="15" font-weight="600">Person reviews</text>
 
-    <rect x="256" y="348" width="168" height="64" rx="12" fill="#161b24" stroke="#2d3544"/>
-    <text x="340" y="376" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">CI</text>
-    <text x="340" y="398" text-anchor="middle" fill="#f4f7fb" font-size="14" font-weight="600">E2E / build</text>
+    <path d="M266 330H306" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M298 324L306 330L298 336" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M528 330H568" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M560 324L568 330L560 336" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M790 330H830" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M822 324L830 330L822 336" fill="none" stroke="#6ee7b7" stroke-width="2"/>
 
-    <rect x="464" y="348" width="168" height="64" rx="12" fill="#161b24" stroke="#2d3544"/>
-    <text x="548" y="376" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">IMAGE</text>
-    <text x="548" y="398" text-anchor="middle" fill="#f4f7fb" font-size="14" font-weight="600">Docker</text>
+    <text x="44" y="404" fill="#6ee7b7" font-size="12" font-weight="600" letter-spacing="2.4">DELIVERY</text>
+    <text x="44" y="426" fill="#9aa3b2" font-size="13">PR checks, then promote. Recette before prod. The voice agent can be tested offline, with no API key.</text>
 
-    <rect x="672" y="348" width="168" height="64" rx="12" fill="#161b24" stroke="#2d3544"/>
-    <text x="756" y="376" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">RECETTE</text>
-    <text x="756" y="398" text-anchor="middle" fill="#f4f7fb" font-size="14" font-weight="600">gated promote</text>
+    <rect x="44" y="442" width="179" height="68" rx="12" fill="#161b24" stroke="#2d3544"/>
+    <text x="133" y="468" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">PR</text>
+    <text x="133" y="490" text-anchor="middle" fill="#f4f7fb" font-size="14" font-weight="600">lint / tests</text>
 
-    <rect x="880" y="348" width="172" height="64" rx="12" fill="#12201c" stroke="#2f5a4a"/>
-    <text x="966" y="376" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">PROD</text>
-    <text x="966" y="398" text-anchor="middle" fill="#f4f7fb" font-size="14" font-weight="600">web / API / mobile</text>
+    <rect x="251" y="442" width="179" height="68" rx="12" fill="#161b24" stroke="#2d3544"/>
+    <text x="340" y="468" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">CI</text>
+    <text x="340" y="490" text-anchor="middle" fill="#f4f7fb" font-size="14" font-weight="600">E2E / build</text>
 
-    <path d="M216 380H256" stroke="#6ee7b7" stroke-width="2"/>
-    <path d="M248 374L256 380L248 386" fill="none" stroke="#6ee7b7" stroke-width="2"/>
-    <path d="M424 380H464" stroke="#6ee7b7" stroke-width="2"/>
-    <path d="M456 374L464 380L456 386" fill="none" stroke="#6ee7b7" stroke-width="2"/>
-    <path d="M632 380H672" stroke="#6ee7b7" stroke-width="2"/>
-    <path d="M664 374L672 380L664 386" fill="none" stroke="#6ee7b7" stroke-width="2"/>
-    <path d="M840 380H880" stroke="#6ee7b7" stroke-width="2"/>
-    <path d="M872 374L880 380L872 386" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+    <rect x="458" y="442" width="179" height="68" rx="12" fill="#161b24" stroke="#2d3544"/>
+    <text x="547" y="468" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">IMAGE</text>
+    <text x="547" y="490" text-anchor="middle" fill="#f4f7fb" font-size="14" font-weight="600">Docker</text>
 
-    <text x="48" y="460" fill="#6ee7b7" font-size="12" font-weight="600" letter-spacing="2.4">PRINCIPLES</text>
-    <text x="48" y="488" fill="#d5dbe6" font-size="15">The gateway authenticates. Domain stays internal. The model is a worker with timeouts and fallbacks.</text>
-    <text x="48" y="514" fill="#d5dbe6" font-size="15">Nothing ships laptop-to-prod. Recette sees the same image that prod will run.</text>
+    <rect x="665" y="442" width="179" height="68" rx="12" fill="#161b24" stroke="#2d3544"/>
+    <text x="754" y="468" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">RECETTE</text>
+    <text x="754" y="490" text-anchor="middle" fill="#f4f7fb" font-size="14" font-weight="600">gated promote</text>
+
+    <rect x="872" y="442" width="179" height="68" rx="12" fill="#12201c" stroke="#2f5a4a"/>
+    <text x="961" y="468" text-anchor="middle" fill="#9aa3b2" font-size="11" letter-spacing="1.6">PROD</text>
+    <text x="961" y="490" text-anchor="middle" fill="#f4f7fb" font-size="14" font-weight="600">API / mobile</text>
+
+    <path d="M223 476H251" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M243 470L251 476L243 482" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M430 476H458" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M450 470L458 476L450 482" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M637 476H665" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M657 470L665 476L657 482" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M844 476H872" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M864 470L872 476L864 482" fill="none" stroke="#6ee7b7" stroke-width="2"/>
+
+    <text x="44" y="548" fill="#6ee7b7" font-size="12" font-weight="600" letter-spacing="2.4">PRINCIPLES</text>
+    <text x="44" y="574" fill="#d5dbe6" font-size="14">Tools and providers stay behind a checked boundary. A draft stops for the person's decision.</text>
   </g>
 </svg>
