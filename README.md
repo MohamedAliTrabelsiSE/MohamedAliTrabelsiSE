@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/MohamedAliTrabelsiSE/MohamedAliTrabelsiSE/raw/main/assets/header.png?v=3" alt="Mohamed Ali Trabelsi — Software Engineer, Backend and AI Systems" width="900" />
+  <img src="https://github.com/MohamedAliTrabelsiSE/MohamedAliTrabelsiSE/raw/main/assets/header.gif?v=4" alt="Mohamed Ali Trabelsi — Software Engineer, Backend and AI Systems" width="900" />
 </p>
 
 <p align="center">
@@ -73,7 +73,7 @@ Expo app and NestJS API for a driver tour and a customer tracking code. Routing 
 ---
 
 <p align="center">
-  <img src="https://github.com/MohamedAliTrabelsiSE/MohamedAliTrabelsiSE/raw/main/assets/runtime-and-delivery.png?v=3" alt="How I design software: services, realtime, and delivery" width="900" />
+  <img src="https://github.com/MohamedAliTrabelsiSE/MohamedAliTrabelsiSE/raw/main/assets/runtime-and-delivery.gif?v=4" alt="How I design software: services, realtime, and delivery" width="900" />
 </p>
 
 <table>
